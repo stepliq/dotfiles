@@ -24,6 +24,7 @@
         - { dnf: iotop-c, apt: iotop-c, pac: iotop-c }
         - lazygit
         - { brew: lazydocker }
+        - { brew: viddy }
         - coreutils
         - { apt: unp, pac: unp, brew: unp }
         - asciinema
@@ -182,6 +183,7 @@
     - command: bash scripts/install-cli-fallbacks.sh || true
     - command: bash scripts/install-lnav.sh || true
     - command: bash scripts/install-ov.sh || true
+    - command: bash scripts/install-viddy.sh || true
     - command: bash scripts/install-watchman.sh || true
     - command: bash scripts/install-git-branchless.sh || true
     - command: bash scripts/install-xxh.sh || true

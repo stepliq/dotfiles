@@ -18,6 +18,7 @@ dotfiles_die() {
 
 dotfiles_skip_apps() {
   [[ -n ${DOTFILES_SKIP_APPS:-} ]] && exit 0
+  return 0
 }
 
 dotfiles_have_cmd() {
