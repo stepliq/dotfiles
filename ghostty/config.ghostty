@@ -1,5 +1,7 @@
 theme = dark:catppuccin-frappe.conf,light:catppuccin-latte.conf
 
+shell-integration-features = cursor,title,ssh-env,ssh-terminfo,path
+
 notify-on-command-finish = unfocused
 notify-on-command-finish-action = no-bell,notify
 notify-on-command-finish-after = 5s
