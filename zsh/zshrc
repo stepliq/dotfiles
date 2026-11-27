@@ -3,6 +3,7 @@ _zshrc_parts=(
   env zinit history keys fzf compat
   fn-docker fn-git fn-fzf fn-media fn-misc
   aliases aliases-work path worktrees syntax
+  local
 )
 for _part in $_zshrc_parts; do
   [[ -r "$ZSH_CONFIG_DIR/rc/$_part.zsh" ]] && source "$ZSH_CONFIG_DIR/rc/$_part.zsh"

@@ -1,17 +1,11 @@
 {
   "packages": [
-    "npm:pi-subagents",
+    "npm:pi-subagents@latest",
     "npm:pi-background-tasks@latest",
-    "npm:pi-web-access",
-    "npm:@plannotator/pi-extension",
-    "npm:@rahularya01/pi-cursor"
+    "npm:pi-web-access@latest",
+    "npm:@plannotator/pi-extension@latest",
+    "npm:@rahularya01/pi-cursor@latest"
   ],
-  "lastChangelogVersion": "1.5.0",
   "theme": "dark",
-  "hideThinkingBlock": false,
-  "extensionChangelogVersions": {
-    "{\"source\":\"npm:pi-subagents\",\"scope\":\"user\"}": "0.87.0",
-    "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.47.0",
-    "{\"source\":\"npm:@rahularya01/pi-cursor\",\"scope\":\"user\"}": "1.4.39"
-  }
+  "hideThinkingBlock": false
 }
