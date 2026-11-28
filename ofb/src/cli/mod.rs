@@ -24,6 +24,7 @@ fn styles() -> Styles {
 #[derive(Debug, Parser)]
 #[command(
     name = "ofb",
+    version = env!("CARGO_PKG_VERSION"),
     about = "OpenFreebuds RPC helper — CLI + GUI",
     long_about = "Talk to a running OpenFreebuds instance over its local HTTP RPC.\n\n\
 Examples:\n  \
