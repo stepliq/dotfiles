@@ -39,6 +39,7 @@
         - procs
         - fastfetch
         - fq
+        - hyperfine
         - just
         - fclones
         - erdtree
@@ -150,10 +151,6 @@
     ~/.local/libexec/run-jetbrainsd:
       path: jetbrains/run-jetbrainsd.sh
       create: true
-    ~/.local/bin/ofb:
-      path: scripts/ofb
-      create: true
-      force: true
     ~/.pi/agent/settings.json:
       path: pi/settings.json
       create: true
@@ -188,7 +185,9 @@
     - command: bash scripts/install-lnav.sh || true
     - command: bash scripts/install-ov.sh || true
     - command: bash scripts/install-viddy.sh || true
+    - command: bash scripts/install-hyperfine.sh || true
     - command: bash scripts/install-openfreebuds.sh || true
+    - command: bash scripts/install-ofb.sh || true
     - command: bash scripts/install-watchman.sh || true
     - command: bash scripts/install-git-branchless.sh || true
     - command: bash scripts/install-xxh.sh || true

@@ -1,4 +1,4 @@
-fpath=(/usr/local/share/zsh/site-functions /usr/share/zsh/site-functions $fpath)
+fpath=($HOME/.local/share/zsh/site-functions /usr/local/share/zsh/site-functions /usr/share/zsh/site-functions $fpath)
 
 if [[ ! -f "$HOME/.local/share/zinit/zinit.git/zinit.zsh" ]]; then
   mkdir -p ~/.local/share/zinit && \
@@ -23,7 +23,16 @@ zinit snippet OMZL::async_prompt.zsh
 zinit snippet OMZL::prompt_info_functions.zsh
 zinit snippet OMZL::theme-and-appearance.zsh
 
-autoload -Uz compinit && compinit -C
+# compinit -C skips scanning; rebuild when dump is missing/stale or a user completion is newer.
+autoload -Uz compinit
+_zcompdump="${ZDOTDIR:-$HOME}/.zcompdump"
+_site_funcs="$HOME/.local/share/zsh/site-functions"
+if [[ ! -s $_zcompdump || -n ${_zcompdump}(#qN.mh+24) || -n ${_site_funcs}/*(#qN+$_zcompdump) ]]; then
+  compinit
+else
+  compinit -C
+fi
+unset _zcompdump _site_funcs
 
 zmodload -i zsh/complist 2>/dev/null
 zstyle ':completion:*' menu select=2
