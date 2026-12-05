@@ -1,0 +1,5 @@
+#!/bin/sh
+if pgrep -x sublime_text >/dev/null 2>&1 || pgrep -x subl >/dev/null 2>&1; then
+  exec subl -n -w "$@"
+fi
+exec subl -w "$@"
