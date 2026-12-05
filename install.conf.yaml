@@ -166,6 +166,9 @@
     ~/.local/bin/git-subl:
       path: sublime/git-subl
       create: true
+    ~/.config/sublime-text/Packages/Catppuccin:
+      path: sublime/catppuccin
+      create: true
 
 - shell:
     - command: bash scripts/install-ssh-agent.sh

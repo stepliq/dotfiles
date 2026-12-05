@@ -7,3 +7,6 @@
 [submodule "ghostty/catppuccin"]
 	path = ghostty/catppuccin
 	url = https://github.com/catppuccin/ghostty.git
+[submodule "sublime/catppuccin"]
+	path = sublime/catppuccin
+	url = https://github.com/catppuccin/sublime-text.git
