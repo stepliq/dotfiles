@@ -4,8 +4,8 @@ ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 # shellcheck source=lib/common.sh
 source "${ROOT}/lib/common.sh"
 dotfiles_skip_apps
-if [[ -x "${HOME}/.go/bin/go" ]] || dotfiles_have_cmd go; then
-  dotfiles_log "already installed ($(command -v go 2>/dev/null || echo "${HOME}/.go/bin/go"))"
+if [[ -x "${HOME}/.go/bin/go" ]]; then
+  dotfiles_log "already installed (${HOME}/.go/bin/go)"
   exit 0
 fi
 

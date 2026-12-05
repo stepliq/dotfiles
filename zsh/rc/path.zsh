@@ -21,8 +21,15 @@ zinit light-mode for \
 export PATH=$HOME/.cargo/bin:$PATH
 # alias cursor="$HOME/.cursor/cursor.AppImage --no-sandbox"
 
-export GOROOT=$HOME/.go
-export GOPATH=$HOME/go
-export PATH=$PATH:$GOROOT/bin:$GOPATH/bin
+if [[ -x "$HOME/.go/bin/go" ]]; then
+  export GOROOT="$HOME/.go"
+elif [[ -d /usr/lib/go ]]; then
+  export GOROOT=/usr/lib/go
+else
+  unset GOROOT
+fi
+export GOPATH="$HOME/go"
+[[ -n ${GOROOT:-} ]] && export PATH="$GOROOT/bin:$PATH"
+export PATH="$PATH:$GOPATH/bin"
 
 [[ -d $HOME/.local/lib/kache/shims ]] && export PATH=$HOME/.local/lib/kache/shims:$PATH
