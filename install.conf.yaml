@@ -159,10 +159,6 @@
       path: pi/APPEND_SYSTEM.md
       create: true
       backup: true
-    ~/.config/sublime-text/Packages/User/Preferences.sublime-settings:
-      path: sublime/Preferences.sublime-settings
-      create: true
-      backup: true
     ~/.local/bin/git-subl:
       path: sublime/git-subl
       create: true
@@ -176,6 +172,7 @@
     - command: bash scripts/install-gdb-dashboard.sh || true
     - command: bash scripts/install-ghostty.sh || true
     - command: bash scripts/install-sublime-text.sh || true
+    - command: bash scripts/seed-sublime-preferences.sh || true
     - command: bash scripts/configure-git-editor.sh || true
     - command: bash scripts/install-nvm.sh || true
     - command: bash scripts/install-branchlet.sh || true
